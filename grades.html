@@ -155,4 +155,285 @@
 			<div class="row">
 				<div class="col-xs-12">
 					<ul class="nav nav-tabs" style="margin-bottom: 15px;">
-						<li
+						<li class="active"><a href="#load-grade" data-toggle="tab">Cargar Nota (Profesor)</a></li>
+						<li><a href="#student-grades" data-toggle="tab">Mis Notas / Boletín (Alumno)</a></li>
+					</ul>
+
+					<div id="myTabContent" class="tab-content">
+						<!-- TAB 1: CARGAR NOTA (PROFESOR) -->
+						<div class="tab-pane fade active in" id="load-grade">
+							<div class="container-fluid">
+								<div class="row">
+									<div class="col-xs-12 col-md-10 col-md-offset-1">
+										<form id="form-grade">
+											<div class="form-group">
+												<label class="control-label">Estudiante</label>
+												<select class="form-control" id="grade-student" required>
+													<option value="Carlos Alfaro">Carlos Alfaro (1° Grado)</option>
+													<option value="Alicia Melendez">Alicia Melendez (2° Grado)</option>
+													<option value="Sarai Mercado">Sarai Mercado (3° Grado)</option>
+													<option value="Alba Bonilla">Alba Bonilla (4° Grado)</option>
+												</select>
+											</div>
+
+											<div class="form-group">
+												<label class="control-label">Asignatura</label>
+												<select class="form-control" id="grade-subject" required>
+													<option value="Matemática">Matemática</option>
+													<option value="Lengua y Literatura">Lengua y Literatura</option>
+													<option value="Programación">Programación</option>
+													<option value="Ciencias Naturales">Ciencias Naturales</option>
+													<option value="Historia">Historia</option>
+												</select>
+											</div>
+
+											<div class="form-group">
+												<label class="control-label">Período</label>
+												<select class="form-control" id="grade-period" required>
+													<option value="1° Trimestre">1° Trimestre</option>
+													<option value="2° Trimestre">2° Trimestre</option>
+													<option value="3° Trimestre">3° Trimestre</option>
+												</select>
+											</div>
+
+											<div class="form-group">
+												<label class="control-label">Instancia de Evaluación</label>
+												<select class="form-control" id="grade-instance" required>
+													<option value="Examen Parcial">Examen Parcial</option>
+													<option value="Trabajo Práctico">Trabajo Práctico</option>
+													<option value="Examen Final">Examen Final</option>
+												</select>
+											</div>
+
+											<div class="form-group label-floating">
+												<label class="control-label">Calificación (1 a 10)</label>
+												<input class="form-control" id="grade-score" type="number" min="1" max="10" step="0.5" required>
+											</div>
+
+											<div class="form-group label-floating">
+												<label class="control-label">Observación del Docente (Opcional)</label>
+												<textarea class="form-control" id="grade-note" rows="2"></textarea>
+											</div>
+
+											<p class="text-center">
+												<button type="submit" class="btn btn-info btn-raised btn-sm">
+													<i class="zmdi zmdi-floppy"></i> Guardar Calificación
+												</button>
+											</p>
+										</form>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<!-- TAB 2: VER NOTAS (ALUMNO) -->
+						<div class="tab-pane fade" id="student-grades">
+							<div class="row" style="margin-bottom: 15px;">
+								<div class="col-xs-12 col-sm-6">
+									<div class="form-group">
+										<label class="control-label">Filtrar por Estudiante:</label>
+										<select class="form-control" id="filter-student">
+											<option value="ALL">Todos los estudiantes</option>
+											<option value="Carlos Alfaro">Carlos Alfaro</option>
+											<option value="Alicia Melendez">Alicia Melendez</option>
+											<option value="Sarai Mercado">Sarai Mercado</option>
+											<option value="Alba Bonilla">Alba Bonilla</option>
+										</select>
+									</div>
+								</div>
+								<div class="col-xs-12 col-sm-6 text-right" style="padding-top: 25px;">
+									<span class="label label-info" style="font-size: 14px; padding: 8px 12px;">
+										Promedio visible: <strong id="avg-grade">0.00</strong>
+									</span>
+								</div>
+							</div>
+
+							<div class="table-responsive">
+								<table class="table table-hover text-center">
+									<thead>
+										<tr>
+											<th class="text-center">#</th>
+											<th class="text-center">Estudiante</th>
+											<th class="text-center">Asignatura</th>
+											<th class="text-center">Período</th>
+											<th class="text-center">Instancia</th>
+											<th class="text-center">Nota</th>
+											<th class="text-center">Estado</th>
+											<th class="text-center">Observación</th>
+											<th class="text-center">Borrar</th>
+										</tr>
+									</thead>
+									<tbody id="grades-tbody">
+										<!-- Se completa dinámicamente con JS -->
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Notifications area -->
+	<section class="full-box Notifications-area">
+		<div class="full-box Notifications-bg btn-Notifications-area"></div>
+		<div class="full-box Notifications-body">
+			<div class="Notifications-body-title text-titles text-center">
+				Notificaciones <i class="zmdi zmdi-close btn-Notifications-area"></i>
+			</div>
+			<div class="list-group">
+				<div class="list-group-item">
+					<div class="row-action-primary">
+						<i class="zmdi zmdi-info"></i>
+					</div>
+					<div class="row-content">
+						<div class="least-content">Ahora</div>
+						<h4 class="list-group-item-heading">Módulo de Calificaciones</h4>
+						<p class="list-group-item-text">Datos guardados localmente en el navegador.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Dialog help -->
+	<div class="modal fade" tabindex="-1" role="dialog" id="Dialog-Help">
+		<div class="modal-dialog" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+					<h4 class="modal-title">Ayuda</h4>
+				</div>
+				<div class="modal-body">
+					<p>En la pestaña "Cargar Nota" el docente registra calificaciones. En "Mis Notas / Boletín" el alumno consulta sus resultados.</p>
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-primary btn-raised" data-dismiss="modal"><i class="zmdi zmdi-thumb-up"></i> Listo</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!--====== Scripts -->
+	<script src="./js/jquery-3.1.1.min.js"></script>
+	<script src="./js/sweetalert2.min.js"></script>
+	<script src="./js/bootstrap.min.js"></script>
+	<script src="./js/material.min.js"></script>
+	<script src="./js/ripples.min.js"></script>
+	<script src="./js/jquery.mCustomScrollbar.concat.min.js"></script>
+	<script src="./js/main.js"></script>
+	<script>
+		$.material.init();
+
+		// Datos iniciales hardcodeados (simulan respuesta de BD)
+		const initialGrades = [
+			{ id: 1, student: "Carlos Alfaro", subject: "Matemática", period: "1° Trimestre", instance: "Examen Parcial", score: 8.5, note: "Muy buen desempeño" },
+			{ id: 2, student: "Carlos Alfaro", subject: "Programación", period: "1° Trimestre", instance: "Trabajo Práctico", score: 9.0, note: "Entregado en término" },
+			{ id: 3, student: "Alicia Melendez", subject: "Lengua y Literatura", period: "1° Trimestre", instance: "Examen Parcial", score: 5.5, note: "Debe reforzar análisis" },
+			{ id: 4, student: "Sarai Mercado", subject: "Historia", period: "1° Trimestre", instance: "Examen Final", score: 7.0, note: "Aprobado" }
+		];
+
+		function getGrades() {
+			const stored = localStorage.getItem("school_grades");
+			if (!stored) {
+				localStorage.setItem("school_grades", JSON.stringify(initialGrades));
+				return initialGrades;
+			}
+			return JSON.parse(stored);
+		}
+
+		function saveGrades(grades) {
+			localStorage.setItem("school_grades", JSON.stringify(grades));
+		}
+
+		function renderGrades() {
+			const filter = $("#filter-student").val();
+			const allGrades = getGrades();
+			const filtered = filter === "ALL" ? allGrades : allGrades.filter(g => g.student === filter);
+
+			const tbody = $("#grades-tbody");
+			tbody.empty();
+
+			if (filtered.length === 0) {
+				tbody.append('<tr><td colspan="9">No hay calificaciones registradas para este filtro.</td></tr>');
+				$("#avg-grade").text("0.00");
+				return;
+			}
+
+			let sum = 0;
+			filtered.forEach((g, index) => {
+				sum += parseFloat(g.score);
+				const passed = parseFloat(g.score) >= 6;
+				const badge = passed
+					? '<span class="label label-success">Aprobado</span>'
+					: '<span class="label label-danger">Desaprobado</span>';
+
+				tbody.append(`
+					<tr>
+						<td>${index + 1}</td>
+						<td>${g.student}</td>
+						<td>${g.subject}</td>
+						<td>${g.period}</td>
+						<td>${g.instance}</td>
+						<td><strong>${g.score}</strong></td>
+						<td>${badge}</td>
+						<td>${g.note || "-"}</td>
+						<td>
+							<button class="btn btn-danger btn-raised btn-xs btn-delete-grade" data-id="${g.id}">
+								<i class="zmdi zmdi-delete"></i>
+							</button>
+						</td>
+					</tr>
+				`);
+			});
+
+			$("#avg-grade").text((sum / filtered.length).toFixed(2));
+		}
+
+		$(document).ready(function () {
+			renderGrades();
+
+			$("#filter-student").on("change", renderGrades);
+
+			$("#form-grade").on("submit", function (e) {
+				e.preventDefault();
+
+				const scoreVal = parseFloat($("#grade-score").val());
+				if (isNaN(scoreVal) || scoreVal < 1 || scoreVal > 10) {
+					swal("Error", "Ingresá una nota válida entre 1 y 10.", "error");
+					return;
+				}
+
+				const grades = getGrades();
+				const newGrade = {
+					id: Date.now(),
+					student: $("#grade-student").val(),
+					subject: $("#grade-subject").val(),
+					period: $("#grade-period").val(),
+					instance: $("#grade-instance").val(),
+					score: scoreVal,
+					note: $("#grade-note").val().trim()
+				};
+
+				grades.push(newGrade);
+				saveGrades(grades);
+				renderGrades();
+
+				$("#grade-score").val("");
+				$("#grade-note").val("");
+
+				swal("¡Guardado!", "La calificación se registró correctamente.", "success");
+			});
+
+			$(document).on("click", ".btn-delete-grade", function () {
+				const id = $(this).data("id");
+				const updated = getGrades().filter(g => g.id !== id);
+				saveGrades(updated);
+				renderGrades();
+				swal("Eliminado", "La calificación fue borrada.", "info");
+			});
+		});
+	</script>
+</body>
+</html>
