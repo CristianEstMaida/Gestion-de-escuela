@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<title>Asistencia</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+	<link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+	<!-- SideBar -->
+	<section class="full-box cover dashboard-sideBar">
+		<div class="full-box dashboard-sideBar-bg btn-menu-dashboard"></div>
+		<div class="full-box dashboard-sideBar-ct">
+			<!--SideBar Title -->
+			<div class="full-box text-uppercase text-center text-titles dashboard-sideBar-title">
+				empresa <i class="zmdi zmdi-close btn-menu-dashboard visible-xs"></i>
+			</div>
+			<!-- SideBar User info -->
+			<div class="full-box dashboard-sideBar-UserInfo">
+				<figure class="full-box">
+					<img src="./assets/img/avatar.jpg" alt="UserIcon">
+					<figcaption class="text-center text-titles">Nombre de Usuario</figcaption>
+				</figure>
+				<ul class="full-box list-unstyled text-center">
+					<li>
+						<a href="#!">
+							<i class="zmdi zmdi-settings"></i>
+						</a>
+					</li>
+					<li>
+						<a href="#!" class="btn-exit-system">
+							<i class="zmdi zmdi-power"></i>
+						</a>
+					</li>
+				</ul>
+			</div>
+			<!-- SideBar Menu -->
+			<ul class="list-unstyled full-box dashboard-sideBar-Menu">
+				<li>
+					<a href="home.html">
+						<i class="zmdi zmdi-view-dashboard zmdi-hc-fw"></i> Tablero
+					</a>
+				</li>
+				<li>
+					<a href="#!" class="btn-sideBar-SubMenu">
+						<i class="zmdi zmdi-case zmdi-hc-fw"></i> Administración <i class="zmdi zmdi-caret-down pull-right"></i>
+					</a>
+					<ul class="list-unstyled full-box">
+						<li>
+							<a href="period.html"><i class="zmdi zmdi-timer zmdi-hc-fw"></i> Periodo</a>
+						</li>
+						<li>
+							<a href="subject.html"><i class="zmdi zmdi-book zmdi-hc-fw"></i> Asignatura</a>
+						</li>
+						<li>
+							<a href="section.html"><i class="zmdi zmdi-graduation-cap zmdi-hc-fw"></i> Sección</a>
+						</li>
+						<li>
+							<a href="salon.html"><i class="zmdi zmdi-font zmdi-hc-fw"></i> Salón</a>
+						</li>
+					</ul>
+				</li>
+				<li>
+					<a href="#!" class="btn-sideBar-SubMenu">
+						<i class="zmdi zmdi-assignment zmdi-hc-fw"></i> Académico <i class="zmdi zmdi-caret-down pull-right"></i>
+					</a>
+					<ul class="list-unstyled full-box">
+						<li>
+							<a href="grades.html"><i class="zmdi zmdi-check-circle zmdi-hc-fw"></i> Calificaciones</a>
+						</li>
+						<li>
+							<a href="attendance.html"><i class="zmdi zmdi-calendar-check zmdi-hc-fw"></i> Asistencia</a>
+						</li>
+					</ul>
+				</li>
+				<li>
+					<a href="#!" class="btn-sideBar-SubMenu">
+						<i class="zmdi zmdi-account-add zmdi-hc-fw"></i> Usuarios <i class="zmdi zmdi-caret-down pull-right"></i>
+					</a>
+					<ul class="list-unstyled full-box">
+						<li>
+							<a href="admin.html"><i class="zmdi zmdi-account zmdi-hc-fw"></i> Administrador</a>
+						</li>
+						<li>
+							<a href="teacher.html"><i class="zmdi zmdi-male-alt zmdi-hc-fw"></i> Profesor</a>
+						</li>
+						<li>
+							<a href="student.html"><i class="zmdi zmdi-face zmdi-hc-fw"></i> Estudiante</a>
+						</li>
+						<li>
+							<a href="representative.html"><i class="zmdi zmdi-male-female zmdi-hc-fw"></i> Representante</a>
+						</li>
+					</ul>
+				</li>
+				<li>
+					<a href="#!" class="btn-sideBar-SubMenu">
+						<i class="zmdi zmdi-card zmdi-hc-fw"></i> Pagos <i class="zmdi zmdi-caret-down pull-right"></i>
+					</a>
+					<ul class="list-unstyled full-box">
+						<li>
+							<a href="registration.html"><i class="zmdi zmdi-money-box zmdi-hc-fw"></i> Registro</a>
+						</li>
+						<li>
+							<a href="payments.html"><i class="zmdi zmdi-money zmdi-hc-fw"></i> Pagos</a>
+						</li>
+					</ul>
+				</li>
+				<li>
+					<a href="#!" class="btn-sideBar-SubMenu">
+						<i class="zmdi zmdi-shield-security zmdi-hc-fw"></i> Configuración de la Escuela <i class="zmdi zmdi-caret-down pull-right"></i>
+					</a>
+					<ul class="list-unstyled full-box">
+						<li>
+							<a href="school.html"><i class="zmdi zmdi-balance zmdi-hc-fw"></i> Datos de la Escuela</a>
+						</li>
+					</ul>
+				</li>
+			</ul>
+		</div>
+	</section>
+
+	<!-- Content page-->
+	<section class="full-box dashboard-contentPage">
+		<!-- NavBar -->
+		<nav class="full-box dashboard-Navbar">
+			<ul class="full-box list-unstyled text-right">
+				<li class="pull-left">
+					<a href="#!" class="btn-menu-dashboard"><i class="zmdi zmdi-more-vert"></i></a>
+				</li>
+				<li>
+					<a href="#!" class="btn-Notifications-area">
+						<i class="zmdi zmdi-notifications-none"></i>
+						<span class="badge">4</span>
+					</a>
+				</li>
+				<li>
+					<a href="#!" class="btn-search">
+						<i class="zmdi zmdi-search"></i>
+					</a>
+				</li>
+				<li>
+					<a href="#!" class="btn-modal-help">
+						<i class="zmdi zmdi-help-outline"></i>
+					</a>
+				</li>
+			</ul>
+		</nav>
+
+		<!-- Content page -->
+		<div class="container-fluid">
+			<div class="page-header">
+				<h1 class="text-titles"><i class="zmdi zmdi-calendar-check zmdi-hc-fw"></i> Académico <small>Asistencia</small></h1>
+			</div>
+			<p class="lead">Registro diario de asistencia por sección y asignatura, y consulta del historial del estudiante.</p>
+		</div>
+
+		<div class="container-fluid">
+			<div class="row">
+				<div class="col-xs-12">
+					<ul class="nav nav-tabs" style="margin-bottom: 15px;">
+						<li class="active"><a href="#take-attendance" data-toggle="tab">Tomar Asistencia</a></li>
+						<li><a href="#attendance-history" data-toggle="tab">Historial / Alumno</a></li>
+					</ul>
+
+					<div id="myTabContent" class="tab-content">
+						<!-- TAB 1: TOMAR ASISTENCIA -->
+						<div class="tab-pane fade active in" id="take-attendance">
+							<div class="container-fluid">
+								<form id="form-attendance">
+									<div class="row">
+										<div class="col-xs-12 col-sm-4">
+											<div class="form-group">
+												<label class="control-label">Fecha</label>
+												<input type="date" class="form-control" id="att-date" required>
+											</div>
+										</div>
+										<div class="col-xs-12 col-sm-4">
+											<div class="form-group">
+												<label class="control-label">Sección</label>
+												<select class="form-control" id="att-section" required>
+													<option value="1° Grado">1° Grado</option>
+													<option value="2° Grado">2° Grado</option>
+													<option value="3° Grado">3° Grado</option>
+													<option value="4° Grado">4° Grado</option>
+												</select>
+											</div>
+										</div>
+										<div class="col-xs-12 col-sm-4">
+											<div class="form-group">
+												<label class="control-label">Asignatura / Clase</label>
+												<select class="form-control" id="att-subject" required>
+													<option value="Asistencia General">Asistencia General (Preceptoría)</option>
+													<option value="Matemática">Matemática</option>
+													<option value="Lengua y Literatura">Lengua y Literatura</option>
+													<option value="Programación">Programación</option>
+													<option value="Historia">Historia</option>
+												</select>
+											</div>
+										</div>
+									</div>
+
+									<div class="table-responsive" style="margin-top: 15px;">
+										<table class="table table-hover text-center">
+											<thead>
+												<tr>
+													<th class="text-center">#</th>
+													<th class="text-center">Estudiante</th>
+													<th class="text-center">Estado</th>
+													<th class="text-center">Observación</th>
+												</tr>
+											</thead>
+											<tbody id="attendance-sheet-tbody">
+												<!-- Se completa con los estudiantes de ejemplo -->
+											</tbody>
+										</table>
+									</div>
+
+									<p class="text-center" style="margin-top: 20px;">
+										<button type="submit" class="btn btn-info btn-raised btn-sm">
+											<i class="zmdi zmdi-floppy"></i> Guardar Asistencia
+										</button>
+									</p>
+								</form>
+							</div>
+						</div>
+
+						<!-- TAB 2: HISTORIAL / ALUMNO -->
+						<div class="tab-pane fade" id="attendance-history">
+							<div class="row" style="margin-bottom: 15px;">
+								<div class="col-xs-12 col-sm-4">
+									<div class="form-group">
+										<label class="control-label">Estudiante:</label>
+										<select class="form-control" id="filter-att-student">
+											<option value="ALL">Todos los estudiantes</option>
+											<option value="Carlos Alfaro">Carlos Alfaro</option>
+											<option value="Alicia Melendez">Alicia Melendez</option>
+											<option value="Sarai Mercado">Sarai Mercado</option>
+											<option value="Alba Bonilla">Alba Bonilla</option>
+										</select>
+									</div>
+								</div>
+								<div class="col-xs-12 col-sm-4">
+									<div class="form-group">
+										<label class="control-label">Estado:</label>
+										<select class="form-control" id="filter-att-status">
+											<option value="ALL">Todos</option>
+											<option value="Presente">Presente</option>
+											<option value="Ausente">Ausente</option>
+											<option value="Tarde">Tarde</option>
+											<option value="Justificado">Justificado</option>
+										</select>
+									</div>
+								</div>
+								<div class="col-xs-12 col-sm-4 text-right" style="padding-top: 25px;">
+									<span class="label label-info" style="font-size: 13px; padding: 8px 12px;">
+										Presentes: <strong id="att-rate">0%</strong>
+									</span>
+								</div>
+							</div>
+
+							<div class="table-responsive">
+								<table class="table table-hover text-center">
+									<thead>
+										<tr>
+											<th class="text-center">#</th>
+											<th class="text-center">Fecha</th>
+											<th class="text-center">Estudiante</th>
+											<th class="text-center">Sección</th>
+											<th class="text-center">Asignatura / Clase</th>
+											<th class="text-center">Estado</th>
+											<th class="text-center">Observación</th>
+											<th class="text-center">Borrar</th>
+										</tr>
+									</thead>
+									<tbody id="attendance-history-tbody">
+										<!-- Se completa dinámicamente con JS -->
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Notifications area -->
+	<section class="full-box Notifications-area">
+		<div class="full-box Notifications-bg btn-Notifications-area"></div>
+		<div class="full-box Notifications-body">
+			<div class="Notifications-body-title text-titles text-center">
+				Notificaciones <i class="zmdi zmdi-close btn-Notifications-area"></i>
+			</div>
+			<div class="list-group">
+				<div class="list-group-item">
+					<div class="row-action-primary">
+						<i class="zmdi zmdi-info"></i>
+					</div>
+					<div class="row-content">
+						<div class="least-content">Ahora</div>
+						<h4 class="list-group-item-heading">Módulo de Asistencia</h4>
+						<p class="list-group-item-text">Datos guardados localmente en el navegador.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Dialog help -->
+	<div class="modal fade" tabindex="-1" role="dialog" id="Dialog-Help">
+		<div class="modal-dialog" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+					<h4 class="modal-title">Ayuda</h4>
+				</div>
+				<div class="modal-body">
+					<p>En "Tomar Asistencia" se registra el estado diario de los alumnos. En "Historial / Alumno" se consulta el registro y porcentaje de asistencia.</p>
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-primary btn-raised" data-dismiss="modal"><i class="zmdi zmdi-thumb-up"></i> Listo</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!--====== Scripts -->
+	<script src="./js/jquery-3.1.1.min.js"></script>
+	<script src="./js/sweetalert2.min.js"></script>
+	<script src="./js/bootstrap.min.js"></script>
+	<script src="./js/material.min.js"></script>
+	<script src="./js/ripples.min.js"></script>
+	<script src="./js/jquery.mCustomScrollbar.concat.min.js"></script>
+	<script src="./js/main.js"></script>
+	<script>
+		$.material.init();
+
+		const sampleStudents = [
+			{ name: "Carlos Alfaro", section: "1° Grado" },
+			{ name: "Alicia Melendez", section: "2° Grado" },
+			{ name: "Sarai Mercado", section: "3° Grado" },
+			{ name: "Alba Bonilla", section: "4° Grado" }
+		];
+
+		const initialAttendance = [
+			{ id: 1, date: "2026-12-10", student: "Carlos Alfaro", section: "1° Grado", subject: "Programación", status: "Presente", note: "" },
+			{ id: 2, date: "2026-12-10", student: "Alicia Melendez", section: "2° Grado", subject: "Lengua y Literatura", status: "Tarde", note: "Llegó 10 min tarde" },
+			{ id: 3, date: "2026-12-10", student: "Sarai Mercado", section: "3° Grado", subject: "Historia", status: "Ausente", note: "Avisó por familia" },
+			{ id: 4, date: "2026-12-11", student: "Carlos Alfaro", section: "1° Grado", subject: "Matemática", status: "Presente", note: "" }
+		];
+
+		function getAttendance() {
+			const stored = localStorage.getItem("school_attendance");
+			if (!stored) {
+				localStorage.setItem("school_attendance", JSON.stringify(initialAttendance));
+				return initialAttendance;
+			}
+			return JSON.parse(stored);
+		}
+
+		function saveAttendance(records) {
+			localStorage.setItem("school_attendance", JSON.stringify(records));
+		}
+
+		function renderSheet() {
+			const tbody = $("#attendance-sheet-tbody");
+			tbody.empty();
+
+			sampleStudents.forEach((st, idx) => {
+				tbody.append(`
+					<tr data-student="${st.name}">
+						<td>${idx + 1}</td>
+						<td><strong>${st.name}</strong> <small class="text-muted">(${st.section})</small></td>
+						<td>
+							<select class="form-control att-status-select" style="width: 150px; margin: 0 auto;">
+								<option value="Presente">Presente</option>
+								<option value="Ausente">Ausente</option>
+								<option value="Tarde">Tarde</option>
+								<option value="Justificado">Justificado</option>
+							</select>
+						</td>
+						<td>
+							<input type="text" class="form-control att-note-input" placeholder="Observación...">
+						</td>
+					</tr>
+				`);
+			});
+		}
+
+		function getStatusBadge(status) {
+			switch (status) {
+				case "Presente":
+					return '<span class="label label-success">Presente</span>';
+				case "Tarde":
+					return '<span class="label label-warning">Tarde</span>';
+				case "Justificado":
+					return '<span class="label label-info">Justificado</span>';
+				default:
+					return '<span class="label label-danger">Ausente</span>';
+			}
+		}
+
+		function renderHistory() {
+			const studentFilter = $("#filter-att-student").val();
+			const statusFilter = $("#filter-att-status").val();
+			const allRecords = getAttendance();
+
+			const filtered = allRecords.filter(r => {
+				const matchStudent = studentFilter === "ALL" || r.student === studentFilter;
+				const matchStatus = statusFilter === "ALL" || r.status === statusFilter;
+				return matchStudent && matchStatus;
+			});
+
+			const tbody = $("#attendance-history-tbody");
+			tbody.empty();
+
+			if (filtered.length === 0) {
+				tbody.append('<tr><td colspan="8">No hay registros de asistencia para este filtro.</td></tr>');
+				$("#att-rate").text("0%");
+				return;
+			}
+
+			let presentCount = 0;
+
+			filtered.forEach((r, index) => {
+				if (r.status === "Presente") presentCount++;
+
+				tbody.append(`
+					<tr>
+						<td>${index + 1}</td>
+						<td>${r.date}</td>
+						<td>${r.student}</td>
+						<td>${r.section}</td>
+						<td>${r.subject}</td>
+						<td>${getStatusBadge(r.status)}</td>
+						<td>${r.note || "-"}</td>
+						<td>
+							<button class="btn btn-danger btn-raised btn-xs btn-delete-att" data-id="${r.id}">
+								<i class="zmdi zmdi-delete"></i>
+							</button>
+						</td>
+					</tr>
+				`);
+			});
+
+			const rate = ((presentCount / filtered.length) * 100).toFixed(0);
+			$("#att-rate").text(`${rate}%`);
+		}
+
+		$(document).ready(function () {
+			// Fecha de hoy por defecto
+			const today = new Date().toISOString().split("T")[0];
+			$("#att-date").val(today);
+
+			renderSheet();
+			renderHistory();
+
+			$("#filter-att-student, #filter-att-status").on("change", renderHistory);
+
+			$("#form-attendance").on("submit", function (e) {
+				e.preventDefault();
+
+				const date = $("#att-date").val();
+				const section = $("#att-section").val();
+				const subject = $("#att-subject").val();
+
+				if (!date) {
+					swal("Error", "Seleccioná una fecha válida.", "error");
+					return;
+				}
+
+				const records = getAttendance();
+				const baseTime = Date.now();
+
+				$("#attendance-sheet-tbody tr").each(function (idx) {
+					const student = $(this).data("student");
+					const status = $(this).find(".att-status-select").val();
+					const note = $(this).find(".att-note-input").val().trim();
+
+					records.push({
+						id: baseTime + idx,
+						date,
+						student,
+						section,
+						subject,
+						status,
+						note
+					});
+				});
+
+				saveAttendance(records);
+				renderHistory();
+				$(".att-note-input").val("");
+
+				swal("¡Guardado!", "La asistencia se registró correctamente.", "success");
+			});
+
+			$(document).on("click", ".btn-delete-att", function () {
+				const id = $(this).data("id");
+				const updated = getAttendance().filter(r => r.id !== id);
+				saveAttendance(updated);
+				renderHistory();
+				swal("Eliminado", "El registro de asistencia fue borrado.", "info");
+			});
+		});
+	</script>
+</body>
+</html>
